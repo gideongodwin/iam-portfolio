@@ -13,20 +13,7 @@
   padding-top: env(safe-area-inset-top, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0e1a22;
-    --surface: #16262f;
-    --ink: #e8eff2;
-    --muted: #9bb0ba;
-    --line: #2c414c;
-    --allow: #5fd0ae;
-    --allow-bg: #12362c;
-    --deny: #ff8f7a;
-    --deny-bg: #3d1c16;
-    --brass: #d6b25e;
-  }
-}
+
 * { box-sizing: border-box; }
 html {
   scroll-padding-top: env(safe-area-inset-top, 0px);
