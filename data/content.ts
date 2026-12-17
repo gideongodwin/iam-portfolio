@@ -1,6 +1,6 @@
 export const profile = {
   name: "Gideon Godwin",
-  title: "Identity and Access Management Analyst",
+  title: "IAM Analyst",
   headline: "The right people get in. Everyone else stays out.",
   intro:
     "I’m an identity and access management engineer. I design single sign-on, multi-factor authentication, and least-privilege access for companies with thousands of users and hundreds of apps.",
