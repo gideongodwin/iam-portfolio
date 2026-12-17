@@ -3,7 +3,7 @@ export const profile = {
   title: "IAM Analyst",
   headline: "The right people get in. Everyone else stays out.",
   intro:
-    "I’m an identity and access management engineer. I design single sign-on, multi-factor authentication, and least-privilege access for companies with thousands of users and hundreds of apps.",
+    "I’m an identity and access management analyst. I design single sign-on, multi-factor authentication, and least-privilege access for companies with thousands of users and hundreds of apps.",
   email: "ggnsik@gmail.com",
   linkedin: "https://www.linkedin.com/in/gideongodwin/",
   closing: "Need access that’s secure and easy to use?",
