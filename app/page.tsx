@@ -32,7 +32,7 @@ export default function Home() {
 
       <section id="work">
         <div className="wrap">
-          <h2>Selected work</h2>
+          <h2>Lab Guides</h2>
           <div className="cases">
             {projects.map((p) => (
               <article className="case" key={p.title}>
