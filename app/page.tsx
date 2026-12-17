@@ -8,7 +8,7 @@ export default function Home() {
         <nav>
           <b>{profile.name}</b>
           <div>
-            <a href="#work">Work</a>
+            <a href="#work">Lab Guides</a>
             <a href="#skills">Skills</a>
             <a href="#certs">Certifications</a>
             <a href="#contact">Contact</a>
@@ -20,7 +20,7 @@ export default function Home() {
             <h1>{profile.headline}</h1>
             <p>{profile.intro}</p>
             <a className="btn" href="#work">
-              See my projects
+              Explore Labs
             </a>
             <a className="btn alt" href="#contact">
               Get in touch
