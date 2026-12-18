@@ -1,13 +1,13 @@
 :root {
-  --bg: #eef2f4;
-  --surface: #fff;
-  --ink: #10202b;
+  --bg: #F1EFE9;
+  --surface: #f1efe9;
+  --ink: #181b19;
   --muted: #51636f;
   --line: #cbd5db;
   --allow: #17775f;
-  --allow-bg: #dcf2ea;
+  --allow-bg: #A7CE66;
   --deny: #b23a28;
-  --deny-bg: #f9e1dc;
+  --deny-bg: #FF746C;
   --brass: #8a6a22;
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
@@ -26,7 +26,7 @@ body {
   font: 400 17px/1.6 var(--font-body), system-ui, sans-serif;
 }
 h1, h2, h3 {
-  font-family: var(--font-display), "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-brand), "Helvetica Neue", Arial, sans-serif;
   line-height: 1.1;
   margin: 0;
 }
@@ -35,7 +35,7 @@ a { color: inherit; }
 
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; gap: 16px; flex-wrap: wrap; }
-nav b { font: 700 18px var(--font-display), sans-serif; }
+nav b { font: 700 18px var(--font-brand), sans-serif; }
 nav div { display: flex; gap: 22px; font-size: 15px; }
 nav a { text-decoration: none; color: var(--muted); }
 nav a:hover { color: var(--ink); }
@@ -43,10 +43,10 @@ nav a:hover { color: var(--ink); }
 .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; padding: 48px 0 72px; }
 .hero h1 { font-size: clamp(38px, 6vw, 64px); font-weight: 800; letter-spacing: -0.02em; }
 .hero p { color: var(--muted); max-width: 46ch; margin: 20px 0 28px; }
-.btn { display: inline-block; background: var(--ink); color: var(--bg); padding: 12px 22px; border-radius: 6px; text-decoration: none; font-weight: 500; margin-right: 10px; }
+.btn { display: inline-block; background: var(--ink); color: var(--bg); padding: 12px 22px; border-radius: 3px; text-decoration: none; font-weight: 500; margin-right: 10px; }
 .btn.alt { background: none; color: var(--ink); border: 1.5px solid var(--ink); }
 
-.panel { background: var(--surface); border: 1.5px solid var(--ink); border-radius: 10px; padding: 22px; }
+.panel { background: var(--surface); border: 1.5px solid var(--ink); border-radius: 3px; padding: 22px; }
 .panel h2 { font-size: 20px; margin-bottom: 4px; }
 .panel small { color: var(--muted); display: block; margin-bottom: 16px; font-size: 14px; }
 fieldset { border: 0; padding: 0; margin: 0 0 14px; }
@@ -54,11 +54,11 @@ legend { font-weight: 500; font-size: 14px; margin-bottom: 6px; color: var(--mut
 .opts { display: flex; flex-wrap: wrap; gap: 8px; }
 .opts label { cursor: pointer; }
 .opts input { position: absolute; opacity: 0; }
-.opts span { display: inline-block; padding: 7px 13px; border: 1.5px solid var(--line); border-radius: 999px; font-size: 15px; }
+.opts span { display: inline-block; padding: 7px 13px; border: 1.5px solid var(--line); border-radius: 3px; font-size: 15px; }
 .opts input:checked + span { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .opts input:focus-visible + span { outline: 3px solid var(--brass); outline-offset: 2px; }
 .mfa { display: flex; gap: 8px; align-items: center; font-size: 15px; margin-bottom: 16px; }
-.verdict { border-radius: 8px; padding: 14px 16px; transition: background 0.25s, color 0.25s; }
+.verdict { border-radius: 3px; padding: 14px 16px; transition: background 0.25s, color 0.25s; }
 .verdict.allow { background: var(--allow-bg); color: var(--allow); }
 .verdict.deny { background: var(--deny-bg); color: var(--deny); }
 .verdict strong { font: 800 24px var(--font-display), sans-serif; display: block; }
@@ -76,7 +76,7 @@ section > .wrap > h2 { font-size: clamp(28px, 4vw, 38px); margin-bottom: 32px; }
 .cols h3 { font-size: 19px; margin-bottom: 10px; }
 .cols p { margin: 0; color: var(--muted); }
 .certs { display: flex; flex-wrap: wrap; gap: 10px; }
-.certs span { border: 1.5px solid var(--brass); color: var(--brass); padding: 6px 14px; border-radius: 6px; font-weight: 500; font-size: 15px; }
+.certs span { border: 1.5px solid var(--brass); color: var(--brass); padding: 6px 14px; border-radius: 3px; font-weight: 500; font-size: 15px; }
 
 footer { padding: 64px 0 48px; border-top: 1.5px solid var(--line); }
 footer h2 { font-size: clamp(30px, 5vw, 48px); margin-bottom: 16px; }
