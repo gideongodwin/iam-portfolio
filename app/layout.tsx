@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
+import {Manrope, DM_Sans } from "next/font/google";
 import { profile } from "@/data/content";
 import "./globals.css";
 
-const display = Bricolage_Grotesque({
+const display = Manrope({
   subsets: ["latin"],
   weight: ["500", "700", "800"],
   variable: "--font-display",
