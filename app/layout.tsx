@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, IBM_Plex_Sans } from "next/font/google";
+import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
 import { profile } from "@/data/content";
 import "./globals.css";
 
@@ -10,7 +10,7 @@ const display = Bricolage_Grotesque({
   display: "swap",
 });
 
-const body = IBM_Plex_Sans({
+const body = DM_Sans({
   subsets: ["latin"],
   weight: ["400", "500"],
   variable: "--font-body",
